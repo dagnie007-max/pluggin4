@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="url(#grad1)"/>
+
+  <!-- Robot head -->
+  <rect x="42" y="45" width="44" height="38" rx="4" fill="white" opacity="0.95"/>
+
+  <!-- Robot eyes -->
+  <circle cx="54" cy="60" r="4" fill="#667eea"/>
+  <circle cx="74" cy="60" r="4" fill="#667eea"/>
+
+  <!-- Robot antenna -->
+  <line x1="64" y1="45" x2="64" y2="35" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="64" cy="32" r="4" fill="white"/>
+
+  <!-- Robot mouth/smile -->
+  <path d="M 52 72 Q 64 78 76 72" stroke="#667eea" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Search magnifying glass -->
+  <circle cx="90" cy="85" r="8" fill="none" stroke="white" stroke-width="3"/>
+  <line x1="96" y1="91" x2="102" y2="97" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</svg>

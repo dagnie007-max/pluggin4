@@ -1,0 +1,23 @@
+PLACEHOLDER FOR IKONER
+
+For at Chrome extension skal fungere uten feil, trenger du 3 PNG-ikoner:
+- icon16.png (16x16 piksler)
+- icon48.png (48x48 piksler)
+- icon128.png (128x128 piksler)
+
+SE README.md i denne mappen for detaljerte instruksjoner.
+
+ALTERNATIV 1 - Enklest (anbefalt):
+1. Last opp icon.svg til https://cloudconvert.com/svg-to-png
+2. Konverter til 16x16, 48x48 og 128x128 piksler
+3. Lagre filene her
+
+ALTERNATIV 2 - Gratis ikoner:
+1. Gå til https://www.flaticon.com/free-icons/robot
+2. Last ned et robot-ikon
+3. Bruk et verktøy som https://resizeimage.net til å lage 3 størrelser
+4. Lagre filene her
+
+MIDLERTIDIG LØSNING:
+Extension vil fungere uten ikoner, men Chrome vil vise et standard-ikon.
+Du kan legge til ikoner senere.

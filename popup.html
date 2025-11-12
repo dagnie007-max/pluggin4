@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Automatisk Søkerobot</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 Automatisk Søkerobot</h1>
+    </header>
+
+    <section class="control-panel">
+      <div class="status-indicator">
+        <span id="statusText">Status: Inaktiv</span>
+        <div class="status-light" id="statusLight"></div>
+      </div>
+
+      <button id="toggleButton" class="btn btn-primary">Start Robot</button>
+      <button id="manualSearchButton" class="btn btn-secondary">Kjør Søk Nå</button>
+    </section>
+
+    <section class="settings">
+      <h2>⚙️ Innstillinger</h2>
+
+      <div class="setting-item">
+        <label for="intervalInput">Søkeintervall (minutter):</label>
+        <input type="number" id="intervalInput" min="1" max="60" value="5">
+      </div>
+    </section>
+
+    <section class="topics">
+      <h2>📚 Temaer</h2>
+      <div id="topicsList"></div>
+      <button id="addTopicButton" class="btn btn-small">+ Legg til tema</button>
+    </section>
+
+    <section class="statistics">
+      <h2>📊 Statistikk</h2>
+      <div id="statsContent">
+        <p>Totalt antall søk: <strong id="totalSearches">0</strong></p>
+        <p>Siste søk: <strong id="lastSearch">Aldri</strong></p>
+        <div id="topicStats"></div>
+      </div>
+    </section>
+
+    <footer>
+      <p class="version">v1.0.0</p>
+    </footer>
+  </div>
+
+  <!-- Modal for å legge til nytt tema -->
+  <div id="addTopicModal" class="modal">
+    <div class="modal-content">
+      <h3>Legg til nytt tema</h3>
+      <div class="form-group">
+        <label>Temanavn:</label>
+        <input type="text" id="newTopicName" placeholder="F.eks. Teknologi">
+      </div>
+      <div class="form-group">
+        <label>Søkeord (ett per linje):</label>
+        <textarea id="newTopicQueries" rows="5" placeholder="nye teknologier&#10;tech news&#10;programming trends"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button id="saveTopicButton" class="btn btn-primary">Lagre</button>
+        <button id="cancelTopicButton" class="btn btn-secondary">Avbryt</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
